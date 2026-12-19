@@ -135,3 +135,10 @@ nav{justify-content:space-between}nav a{font-size:.875rem;padding:5px}
 .project:nth-child(even) .visual{order:0}.project .visual{min-height:190px}
 section[id],main[id]{scroll-margin-top:105px}
 }
+
+.certification-card{display:grid;grid-template-columns:minmax(66px,100px) minmax(0,1fr);align-items:start;gap:18px}
+.certification-card .credential-image{display:block;background:#fff;border-radius:10px;padding:5px}
+.credential-image img{display:block;width:100%;height:auto}
+.certification-card h3{font-size:clamp(1.25rem,2.1vw,1.65rem);line-height:1.16}
+.credential-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px}
+.credential-links a{font-weight:600;text-decoration:underline;text-underline-offset:3px;color:var(--accent)}
